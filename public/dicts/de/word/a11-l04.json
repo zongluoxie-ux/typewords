@@ -1,0 +1,1862 @@
+[
+  {
+    "word": "die Wohnung",
+    "id": "de4-w1",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "住宅；公寓；复数 die Wohnungen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Die Wohnung ist nicht teuer.",
+        "cn": "这套房租金不贵。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Lampe",
+    "id": "de4-w2",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "灯；复数 die Lampen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Und die Lampe? Sie ist grün.",
+        "cn": "那盏灯呢？它是绿色的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Zimmer",
+    "id": "de4-w3",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "房间；复数 die Zimmer"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wie findest du das Zimmer?",
+        "cn": "你觉得这个房间怎么样？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Küche",
+    "id": "de4-w4",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "厨房；复数 die Küchen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hier ist die Küche.",
+        "cn": "这里是厨房。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Bad",
+    "id": "de4-w5",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "浴室；复数 die Bäder"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Und wo ist das Bad?",
+        "cn": "那浴室在哪里？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Flur",
+    "id": "de4-w6",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "走廊；复数 die Flure"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Toilette",
+    "id": "de4-w7",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "厕所；复数 die Toiletten"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Balkon",
+    "id": "de4-w8",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "阳台；复数 die Balkone"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wir suchen eine Wohnung mit Balkon.",
+        "cn": "我们想找一套带阳台的房子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Wohnzimmer",
+    "id": "de4-w9",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "客厅；复数 die Wohnzimmer"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Haus",
+    "id": "de4-w10",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "房子；复数 die Häuser"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hier",
+    "id": "de4-w11",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "这里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hier ist die Küche.",
+        "cn": "这里是厨房。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dort",
+    "id": "de4-w12",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "那里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Das Bad ist dort, neben der Küche.",
+        "cn": "浴室在那里，厨房旁边。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "alt",
+    "id": "de4-w13",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "旧的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "neu",
+    "id": "de4-w14",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "新的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "groß",
+    "id": "de4-w15",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "大的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "klein",
+    "id": "de4-w16",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "小的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Es ist klein, aber sehr hell.",
+        "cn": "它虽小，却很明亮。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hell",
+    "id": "de4-w17",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "明亮的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Es ist klein, aber sehr hell.",
+        "cn": "它虽小，却很明亮。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dunkel",
+    "id": "de4-w18",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "暗的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "teuer",
+    "id": "de4-w19",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "贵的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Die Wohnung ist nicht teuer.",
+        "cn": "这套房租金不贵。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "billig",
+    "id": "de4-w20",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "便宜的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schön",
+    "id": "de4-w21",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "漂亮的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Er ist schön. Die Farbe gefällt mir.",
+        "cn": "它很好看。我喜欢这个颜色。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hässlich",
+    "id": "de4-w22",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "难看的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kennen",
+    "id": "de4-w23",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "认识；熟悉"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "aber",
+    "id": "de4-w24",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "但是"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Es ist klein, aber sehr hell.",
+        "cn": "它虽小，却很明亮。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nicht",
+    "id": "de4-w25",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "不"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Die Wohnung ist nicht teuer.",
+        "cn": "这套房租金不贵。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Monat",
+    "id": "de4-w26",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "月；复数 die Monate"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sie kostet sechshundert Euro im Monat.",
+        "cn": "每月六百欧元。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schmal",
+    "id": "de4-w27",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "窄的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "breit",
+    "id": "de4-w28",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "宽的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "richtig",
+    "id": "de4-w29",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "对的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schrank",
+    "id": "de4-w30",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "柜子；复数 die Schränke"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Kühlschrank",
+    "id": "de4-w31",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "冰箱；复数 die Kühlschränke"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Sofa",
+    "id": "de4-w32",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "沙发；复数 die Sofas"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Tisch",
+    "id": "de4-w33",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "桌子；复数 die Tische"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wie gefällt dir der Tisch?",
+        "cn": "你觉得这张桌子怎么样？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Stuhl",
+    "id": "de4-w34",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "椅子；复数 die Stühle"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Bett",
+    "id": "de4-w35",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "床；复数 die Betten"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guten Tag, verkaufen Sie noch das Bett?",
+        "cn": "您好，您的床还在卖吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Fernseher",
+    "id": "de4-w36",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "电视机；复数 die Fernseher"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Dusche",
+    "id": "de4-w37",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "淋浴；复数 die Duschen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Herd",
+    "id": "de4-w38",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "炉灶；复数 die Herde"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Badewanne",
+    "id": "de4-w39",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "浴缸；复数 die Badewannen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Teppich",
+    "id": "de4-w40",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "地毯；复数 die Teppiche"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Sessel",
+    "id": "de4-w41",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "扶手椅；复数 die Sessel"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Möbel",
+    "id": "de4-w42",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "家具"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Elektrogerät",
+    "id": "de4-w43",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "电器；复数 die Elektrogeräte"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gefallen",
+    "id": "de4-w44",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "使喜欢"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Farbe",
+    "id": "de4-w45",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "颜色；复数 die Farben"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Er ist schön. Die Farbe gefällt mir.",
+        "cn": "它很好看。我喜欢这个颜色。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "modern",
+    "id": "de4-w46",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "现代的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schwarz",
+    "id": "de4-w47",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "黑色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "grau",
+    "id": "de4-w48",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "灰色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "weiß",
+    "id": "de4-w49",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "白色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "grün",
+    "id": "de4-w50",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "绿色的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Und die Lampe? Sie ist grün.",
+        "cn": "那盏灯呢？它是绿色的。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "braun",
+    "id": "de4-w51",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "棕色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "blau",
+    "id": "de4-w52",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "蓝色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "rot",
+    "id": "de4-w53",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "红色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gelb",
+    "id": "de4-w54",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "黄色的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Zentimeter",
+    "id": "de4-w55",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "厘米"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Handy",
+    "id": "de4-w56",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "手机；复数 die Handys"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Arbeit",
+    "id": "de4-w57",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "工作"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Anzeige",
+    "id": "de4-w58",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "广告；复数 die Anzeigen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hier ist eine Anzeige: zwei Zimmer und ein Bad.",
+        "cn": "这里有一则广告：两个房间，一间浴室。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nett",
+    "id": "de4-w59",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "友好的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Ehepaar",
+    "id": "de4-w60",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "夫妻；复数 die Ehepaare"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "suchen",
+    "id": "de4-w61",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "寻找"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wir suchen eine Wohnung mit Balkon.",
+        "cn": "我们想找一套带阳台的房子。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Garten",
+    "id": "de4-w62",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "花园；复数 die Gärten"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "vermieten",
+    "id": "de4-w63",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "出租"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Apartment",
+    "id": "de4-w64",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "公寓套间；复数 die Apartments"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Raum",
+    "id": "de4-w65",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "房间；空间；复数 die Räume"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Stock",
+    "id": "de4-w66",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "楼层"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "circa",
+    "id": "de4-w67",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "大约"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "privat",
+    "id": "de4-w68",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "私人的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ab sofort",
+    "id": "de4-w69",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "即日起"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "maximal",
+    "id": "de4-w70",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "最多"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Anruf",
+    "id": "de4-w71",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "来电；复数 die Anrufe"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "möbliert",
+    "id": "de4-w72",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "带家具的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Garage",
+    "id": "de4-w73",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "车库；复数 die Garagen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Quadratmeter",
+    "id": "de4-w74",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "平方米"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Miete",
+    "id": "de4-w75",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "房租；复数 die Mieten"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wie hoch ist die Miete?",
+        "cn": "房租多少？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bezahlen",
+    "id": "de4-w76",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "支付"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "verkaufen",
+    "id": "de4-w77",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "卖"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guten Tag, verkaufen Sie noch das Bett?",
+        "cn": "您好，您的床还在卖吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Computer",
+    "id": "de4-w78",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "电脑；复数 die Computer"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schreibtisch",
+    "id": "de4-w79",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "书桌；复数 die Schreibtische"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ungefähr",
+    "id": "de4-w80",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "大约"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Meter",
+    "id": "de4-w81",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "米"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ja. Es ist zwei Meter lang.",
+        "cn": "是的。它长两米。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lang",
+    "id": "de4-w82",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "长的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ja. Es ist zwei Meter lang.",
+        "cn": "是的。它长两米。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "genau",
+    "id": "de4-w83",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "精确地"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sehen",
+    "id": "de4-w84",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "看"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kann ich es morgen sehen?",
+        "cn": "我明天能来看看吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hoch",
+    "id": "de4-w85",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "高的"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wie hoch ist die Miete?",
+        "cn": "房租多少？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "morgen",
+    "id": "de4-w86",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "明天"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Kann ich es morgen sehen?",
+        "cn": "我明天能来看看吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

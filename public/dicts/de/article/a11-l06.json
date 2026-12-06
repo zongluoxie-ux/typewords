@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de6-a1",
+    "title": "Der Wetterbericht",
+    "titleTranslate": "天气预报",
+    "text": "Wie ist das Wetter in Hamburg?\nHeute ist es windig und kalt.\nMorgen scheint wieder die Sonne.",
+    "textTranslate": "汉堡天气怎么样？\n今天风大，天气冷。\n明天又会出太阳。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de6-a2",
+    "title": "Am Imbiss",
+    "titleTranslate": "在小吃店",
+    "text": "Ich nehme einen Salat, bitte.\nMöchten Sie auch ein Getränk?\nJa, einen Apfelsaft, bitte.",
+    "textTranslate": "请给我一份沙拉。\n您还要饮料吗？\n要，请给我一杯苹果汁。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de6-a3",
+    "title": "Kein Hunger?",
+    "titleTranslate": "不饿吗",
+    "text": "Hast du keinen Hunger?\nDoch, ich habe Hunger.\nIch möchte aber keine Pommes.",
+    "textTranslate": "你不饿吗？\n不，我饿了。\n不过我不想吃薯条。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de6-a4",
+    "title": "Am Wochenende",
+    "titleTranslate": "周末",
+    "text": "Was machst du in deiner Freizeit?\nIch fahre gern Fahrrad und treffe Freunde.\nAm Sonntag spielen wir Tischtennis.",
+    "textTranslate": "你空闲时做什么？\n我喜欢骑自行车，也喜欢见朋友。\n星期天我们打乒乓球。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de6-a5",
+    "title": "Mein Hobby",
+    "titleTranslate": "我的爱好",
+    "text": "Was fotografierst du gern?\nIch fotografiere gern Wolken.\nIch sammle die Fotos auf meinem Handy.",
+    "textTranslate": "你喜欢拍什么？\n我喜欢拍云。\n我把这些照片存在手机里。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

@@ -1,0 +1,1032 @@
+[
+  {
+    "word": "der Weg",
+    "id": "de11-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "路；复数 die Wege"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Kreuzung",
+    "id": "de11-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "十字路口；复数 die Kreuzungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Ampel",
+    "id": "de11-w3",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "红绿灯；复数 die Ampeln"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Gehen Sie geradeaus bis zur Ampel.",
+        "cn": "一直往前走到红绿灯。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "links",
+    "id": "de11-w4",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "向左；左边"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "rechts",
+    "id": "de11-w5",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "向右；右边"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Dort gehen Sie nach rechts.",
+        "cn": "在那里向右转。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "geradeaus",
+    "id": "de11-w6",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "一直往前"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Gehen Sie geradeaus bis zur Ampel.",
+        "cn": "一直往前走到红绿灯。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "abbiegen",
+    "id": "de11-w7",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "转弯"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Brücke",
+    "id": "de11-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "桥；复数 die Brücken"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ist das vor oder hinter der Brücke?",
+        "cn": "那是在桥前还是桥后？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Straße",
+    "id": "de11-w9",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "街道；复数 die Straßen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Haltestelle",
+    "id": "de11-w10",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "车站；复数 die Haltestellen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Bahnhof",
+    "id": "de11-w11",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "火车站；复数 die Bahnhöfe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich gehe zum Bahnhof. Und du?",
+        "cn": "我去火车站。你呢？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Richtung",
+    "id": "de11-w12",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "方向；复数 die Richtungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Verkehrsmittel",
+    "id": "de11-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "交通工具；复数 die Verkehrsmittel"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Bus",
+    "id": "de11-w14",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "公共汽车；复数 die Busse"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Bei Regen fahre ich mit dem Bus.",
+        "cn": "下雨时我坐公交。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Straßenbahn",
+    "id": "de11-w15",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "有轨电车；复数 die Straßenbahnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die U-Bahn",
+    "id": "de11-w16",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "地铁；复数 die U-Bahnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die S-Bahn",
+    "id": "de11-w17",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "市郊铁路；复数 die S-Bahnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Zug",
+    "id": "de11-w18",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "火车；复数 die Züge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Von welchem Gleis fährt der Zug ab?",
+        "cn": "火车从哪条股道发车？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Flugzeug",
+    "id": "de11-w19",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "飞机；复数 die Flugzeuge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "fliegen",
+    "id": "de11-w20",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "乘飞机；飞"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zu Fuß",
+    "id": "de11-w21",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "步行"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mit",
+    "id": "de11-w22",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "用；和"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Bei Regen fahre ich mit dem Bus.",
+        "cn": "下雨时我坐公交。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Kiosk",
+    "id": "de11-w23",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "售货亭；复数 die Kioske"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Tankstelle",
+    "id": "de11-w24",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "加油站；复数 die Tankstellen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Platz",
+    "id": "de11-w25",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "广场；位置；复数 die Plätze"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Post",
+    "id": "de11-w26",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "邮局；邮政"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Entschuldigung, wie komme ich zur Post?",
+        "cn": "打扰一下，去邮局怎么走？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Bank",
+    "id": "de11-w27",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "银行；复数 die Banken"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Die Bank ist neben der Post.",
+        "cn": "银行在邮局旁边。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "neben",
+    "id": "de11-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在旁边"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Die Bank ist neben der Post.",
+        "cn": "银行在邮局旁边。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hinter",
+    "id": "de11-w29",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在后面"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ist das vor oder hinter der Brücke?",
+        "cn": "那是在桥前还是桥后？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zwischen",
+    "id": "de11-w30",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在中间"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "über",
+    "id": "de11-w31",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在上方"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "unter",
+    "id": "de11-w32",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在下方"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Fußgängerzone",
+    "id": "de11-w33",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "步行街区；复数 die Fußgängerzonen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ausleihen",
+    "id": "de11-w34",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "借出；借用"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Ecke",
+    "id": "de11-w35",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "拐角；复数 die Ecken"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "drüben",
+    "id": "de11-w36",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在那边"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Gleis",
+    "id": "de11-w37",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "股道；复数 die Gleise"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Von welchem Gleis fährt der Zug ab?",
+        "cn": "火车从哪条股道发车？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "abfahren",
+    "id": "de11-w38",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "发车"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "einsteigen",
+    "id": "de11-w39",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "上车"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "aussteigen",
+    "id": "de11-w40",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "下车"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "umsteigen",
+    "id": "de11-w41",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "换乘"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Muss ich in Bremen umsteigen?",
+        "cn": "我需要在不来梅换车吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ankommen",
+    "id": "de11-w42",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "到达"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Verspätung",
+    "id": "de11-w43",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "晚点；复数 die Verspätungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Durchsage",
+    "id": "de11-w44",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "广播通知；复数 die Durchsagen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schalter",
+    "id": "de11-w45",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "窗口；复数 die Schalter"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Fahrplan",
+    "id": "de11-w46",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "时刻表；复数 die Fahrpläne"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hin und zurück",
+    "id": "de11-w47",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "往返"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "einfach",
+    "id": "de11-w48",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "单程"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de-a11-l1-a1",
+    "title": "Im Deutschkurs",
+    "titleTranslate": "德语课上",
+    "text": "Hallo, ich bin Mia.\nWie heißt du?\nIch heiße Lin.\nWoher kommst du, Lin?\nIch komme aus China.\nUnd ich komme aus Hamburg.",
+    "textTranslate": "你好，我是米娅。\n你叫什么名字？\n我叫林。\n林，你来自哪里？\n我来自中国。\n而我来自汉堡。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de-a11-l1-a2",
+    "title": "Bei der Anmeldung",
+    "titleTranslate": "在报名处",
+    "text": "Guten Morgen!\nWie heißen Sie?\nMein Name ist Emma Wolf.\nWie schreiben Sie Ihren Nachnamen?\nMein Nachname ist Wolf.\nVielen Dank, Frau Wolf.",
+    "textTranslate": "早上好！\n您叫什么名字？\n我叫埃玛·沃尔夫。\n您的姓怎么写？\n我姓沃尔夫。\n非常感谢，沃尔夫女士。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de-a11-l1-a3",
+    "title": "In der Pause",
+    "titleTranslate": "课间聊天",
+    "text": "Wo wohnst du jetzt?\nIch wohne in Hamburg.\nWelche Sprachen sprichst du?\nIch spreche Chinesisch und ein bisschen Deutsch.\nBis morgen, Lin!\nTschüs, Mia!",
+    "textTranslate": "你现在住在哪里？\n我住在汉堡。\n你会说哪些语言？\n我会说中文和一点儿德语。\n明天见，林！\n再见，米娅！",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de1-a4",
+    "title": "Am Telefon",
+    "titleTranslate": "在电话里",
+    "text": "Guten Tag, hier ist Herr Li.\nWie schreibt man Ihren Namen?\nIch buchstabiere: L, I.\nVielen Dank, Herr Li. Auf Wiederhören!",
+    "textTranslate": "您好，我是李先生。\n您的姓怎么写？\n我拼一下：L、I。\n非常感谢，李先生。再见！",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de1-a5",
+    "title": "Meine Adresse",
+    "titleTranslate": "我的地址",
+    "text": "Was ist Ihre Adresse?\nIch wohne in der Parkstraße.\nWie ist Ihre Hausnummer?\nMeine Hausnummer ist zehn.",
+    "textTranslate": "您的地址是什么？\n我住在公园街。\n您的门牌号是多少？\n我的门牌号是十号。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

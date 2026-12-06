@@ -1,0 +1,1132 @@
+[
+  {
+    "word": "das Amt",
+    "id": "de9-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "政府办事机构；复数 die Ämter"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Behörde",
+    "id": "de9-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "行政机关；复数 die Behörden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Antrag",
+    "id": "de9-w3",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "申请；复数 die Anträge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Füllen Sie bitte diesen Antrag aus.",
+        "cn": "请填写这份申请。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ausfüllen",
+    "id": "de9-w4",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "填写"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "unterschreiben",
+    "id": "de9-w5",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "签字"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Muss ich hier unterschreiben?",
+        "cn": "我必须在这里签字吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Ausweis",
+    "id": "de9-w6",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "身份证件；复数 die Ausweise"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Pass",
+    "id": "de9-w7",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "护照；复数 die Pässe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Bringen Sie bitte Ihren Pass mit.",
+        "cn": "请带上您的护照。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Führerschein",
+    "id": "de9-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "驾驶证；复数 die Führerscheine"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gültig",
+    "id": "de9-w9",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "有效的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ausländisch",
+    "id": "de9-w10",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "外国的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mitbringen",
+    "id": "de9-w11",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "带来"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Welche Dokumente muss ich mitbringen?",
+        "cn": "我需要带哪些文件？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Ticket",
+    "id": "de9-w12",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "票；复数 die Tickets"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Fahrkarte",
+    "id": "de9-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "车票；复数 die Fahrkarten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Fahrt",
+    "id": "de9-w14",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "行程；复数 die Fahrten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mieten",
+    "id": "de9-w15",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "租用"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "müssen",
+    "id": "de9-w16",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "必须"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dürfen",
+    "id": "de9-w17",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "被允许"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Automat",
+    "id": "de9-w18",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "自动售货机；自动机；复数 die Automaten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bar",
+    "id": "de9-w19",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "用现金"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "funktionieren",
+    "id": "de9-w20",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "正常运转"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Ziel",
+    "id": "de9-w21",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "目的地；复数 die Ziele"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "auswählen",
+    "id": "de9-w22",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "选择"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zuerst",
+    "id": "de9-w23",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "首先"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "danach",
+    "id": "de9-w24",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "然后"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zum Schluss",
+    "id": "de9-w25",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "最后"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "man",
+    "id": "de9-w26",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "泛指人们"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Darf man hier parken?",
+        "cn": "这里可以停车吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "leise",
+    "id": "de9-w27",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "小声的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "laut",
+    "id": "de9-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "大声的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zuhören",
+    "id": "de9-w29",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "倾听"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "warten",
+    "id": "de9-w30",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "等候"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Warten Sie hier, bitte.",
+        "cn": "请在这里等。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Gebühr",
+    "id": "de9-w31",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "费用；复数 die Gebühren"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Kasse",
+    "id": "de9-w32",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "收款处；复数 die Kassen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Parkplatz",
+    "id": "de9-w33",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "停车位；复数 die Parkplätze"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Dann fahre ich zum Parkplatz.",
+        "cn": "那我开去停车场。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "parken",
+    "id": "de9-w34",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "停车"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Darf man hier parken?",
+        "cn": "这里可以停车吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "erlaubt",
+    "id": "de9-w35",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "允许的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "verboten",
+    "id": "de9-w36",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "禁止的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Nein, hier ist Parken verboten.",
+        "cn": "不可以，这里禁止停车。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Gepäck",
+    "id": "de9-w37",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "行李"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "abgeben",
+    "id": "de9-w38",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "递交"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mitnehmen",
+    "id": "de9-w39",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "带走"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Geburtsname",
+    "id": "de9-w40",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "出生时的姓；复数 die Geburtsnamen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Geschlecht",
+    "id": "de9-w41",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "性别；复数 die Geschlechter"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "getrennt",
+    "id": "de9-w42",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "分开的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "männlich",
+    "id": "de9-w43",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "男性的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "weiblich",
+    "id": "de9-w44",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "女性的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "wiederholen",
+    "id": "de9-w45",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "重复"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Können Sie das bitte wiederholen?",
+        "cn": "请您再说一遍好吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "verstehen",
+    "id": "de9-w46",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "理解"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "helfen",
+    "id": "de9-w47",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "帮助"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Auskunft",
+    "id": "de9-w48",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "咨询答复；复数 die Auskünfte"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Dokument",
+    "id": "de9-w49",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "文件；复数 die Dokumente"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Einkommen",
+    "id": "de9-w50",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "收入；复数 die Einkommen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Versicherung",
+    "id": "de9-w51",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "保险；复数 die Versicherungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Botschaft",
+    "id": "de9-w52",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "大使馆；复数 die Botschaften"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Visum",
+    "id": "de9-w53",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "签证；复数 die Visa"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Unterschrift",
+    "id": "de9-w54",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "签名；复数 die Unterschriften"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

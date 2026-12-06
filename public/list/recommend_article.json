@@ -1,0 +1,296 @@
+[
+  {
+    "id": 72001,
+    "enName": "a11-l1-article",
+    "name": "A1.1 · 1 初次见面 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l01.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "初次见面"
+    ]
+  },
+  {
+    "id": 72002,
+    "enName": "a11-l2-article",
+    "name": "A1.1 · 2 我的家庭 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l02.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "我的家庭"
+    ]
+  },
+  {
+    "id": 72003,
+    "enName": "a11-l3-article",
+    "name": "A1.1 · 3 购物 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l03.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "购物"
+    ]
+  },
+  {
+    "id": 72004,
+    "enName": "a11-l4-article",
+    "name": "A1.1 · 4 我的住处 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l04.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "我的住处"
+    ]
+  },
+  {
+    "id": 72005,
+    "enName": "a11-l5-article",
+    "name": "A1.1 · 5 我的一天 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l05.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "我的一天"
+    ]
+  },
+  {
+    "id": 72006,
+    "enName": "a11-l6-article",
+    "name": "A1.1 · 6 休闲时光 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l06.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "休闲时光"
+    ]
+  },
+  {
+    "id": 72007,
+    "enName": "a11-l7-article",
+    "name": "A1.1 · 7 孩子与学校 · 课文",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l07.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "孩子与学校"
+    ]
+  },
+  {
+    "id": 74001,
+    "enName": "a12-l8-article",
+    "name": "A1.2 · 8 职业与工作 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l08.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "职业与工作"
+    ]
+  },
+  {
+    "id": 74002,
+    "enName": "a12-l9-article",
+    "name": "A1.2 · 9 行政办事 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l09.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "行政办事"
+    ]
+  },
+  {
+    "id": 74003,
+    "enName": "a12-l10-article",
+    "name": "A1.2 · 10 健康与疾病 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l10.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "健康与疾病"
+    ]
+  },
+  {
+    "id": 74004,
+    "enName": "a12-l11-article",
+    "name": "A1.2 · 11 市内出行 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l11.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "市内出行"
+    ]
+  },
+  {
+    "id": 74005,
+    "enName": "a12-l12-article",
+    "name": "A1.2 · 12 客户服务 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l12.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "客户服务"
+    ]
+  },
+  {
+    "id": 74006,
+    "enName": "a12-l13-article",
+    "name": "A1.2 · 13 买新衣 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l13.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "买新衣"
+    ]
+  },
+  {
+    "id": 74007,
+    "enName": "a12-l14-article",
+    "name": "A1.2 · 14 节日与庆祝 · 课文",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l14.json",
+    "length": 5,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "article",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "节日与庆祝"
+    ]
+  }
+]

@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "de-a11-l1-w1",
+    "word": "Hallo",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "问候",
+        "cn": "你好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Hallo, ich bin Mia.",
+        "cn": "你好，我是米娅。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w2",
+    "word": "Guten Morgen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "问候",
+        "cn": "早上好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guten Morgen, Herr Klein!",
+        "cn": "早上好，克莱因先生！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w3",
+    "word": "Guten Tag",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "问候",
+        "cn": "您好；日安"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guten Tag, Frau Wolf!",
+        "cn": "您好，沃尔夫女士！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w4",
+    "word": "Guten Abend",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "问候",
+        "cn": "晚上好"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guten Abend, ich heiße Leon.",
+        "cn": "晚上好，我叫莱昂。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w5",
+    "word": "Tschüs",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "告别",
+        "cn": "再见（熟人之间）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Tschüs, bis morgen!",
+        "cn": "再见，明天见！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w6",
+    "word": "Auf Wiedersehen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "告别",
+        "cn": "再见（较正式）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Auf Wiedersehen, Frau Wolf!",
+        "cn": "再见，沃尔夫女士！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w7",
+    "word": "ich",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "代词",
+        "cn": "我"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ich wohne in Hamburg.",
+        "cn": "我住在汉堡。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w8",
+    "word": "du",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "代词",
+        "cn": "你"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wie heißt du?",
+        "cn": "你叫什么名字？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w9",
+    "word": "Sie",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "代词",
+        "cn": "您；您几位"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Woher kommen Sie?",
+        "cn": "您来自哪里？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w10",
+    "word": "heißen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "动词",
+        "cn": "叫作"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ich heiße Lin.",
+        "cn": "我叫林。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w11",
+    "word": "kommen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "动词",
+        "cn": "来"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ich komme aus China.",
+        "cn": "我来自中国。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w12",
+    "word": "wohnen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "动词",
+        "cn": "居住"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wo wohnst du?",
+        "cn": "你住在哪里？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w13",
+    "word": "sprechen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "动词",
+        "cn": "说；讲（某种语言）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Sie spricht Deutsch.",
+        "cn": "她说德语。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w14",
+    "word": "buchstabieren",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "动词",
+        "cn": "逐个字母拼读"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Können Sie das bitte buchstabieren?",
+        "cn": "请您把它拼一下，好吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w15",
+    "word": "der Name",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "名字；复数 die Namen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mein Name ist Lin.",
+        "cn": "我的名字叫林。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w16",
+    "word": "der Vorname",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "名；复数 die Vornamen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mein Vorname ist Mia.",
+        "cn": "我的名是米娅。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w17",
+    "word": "der Nachname",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "姓；复数 die Nachnamen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mein Nachname ist Wolf.",
+        "cn": "我姓沃尔夫。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w18",
+    "word": "die Sprache",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "语言；复数 die Sprachen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Welche Sprachen sprichst du?",
+        "cn": "你会说哪些语言？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w19",
+    "word": "woher",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "疑问副词",
+        "cn": "从哪里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Woher kommst du?",
+        "cn": "你来自哪里？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w20",
+    "word": "wo",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "疑问副词",
+        "cn": "在哪里"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wo wohnen Sie?",
+        "cn": "您住在哪里？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w21",
+    "word": "aus",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "介词",
+        "cn": "从；来自"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Mia kommt aus Berlin.",
+        "cn": "米娅来自柏林。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w22",
+    "word": "Deutsch",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "德语"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wir sprechen Deutsch.",
+        "cn": "我们说德语。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w23",
+    "word": "Chinesisch",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "中文；汉语"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ich spreche Chinesisch.",
+        "cn": "我说中文。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "id": "de-a11-l1-w24",
+    "word": "ein bisschen",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "短语",
+        "cn": "一点儿"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Ich spreche ein bisschen Deutsch.",
+        "cn": "我会说一点儿德语。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Deutschland",
+    "id": "de1-w25",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "德国"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Österreich",
+    "id": "de1-w26",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "奥地利"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Schweiz",
+    "id": "de1-w27",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "瑞士"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "und",
+    "id": "de1-w28",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "和"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Und ich komme aus Hamburg.",
+        "cn": "而我来自汉堡。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sein",
+    "id": "de1-w29",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "是"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ja",
+    "id": "de1-w30",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "是的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nein",
+    "id": "de1-w31",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "不"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "wer",
+    "id": "de1-w32",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "谁"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "wie",
+    "id": "de1-w33",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "如何；怎样"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Wie heißt du?",
+        "cn": "你叫什么名字？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "was",
+    "id": "de1-w34",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "什么"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Was ist Ihre Adresse?",
+        "cn": "您的地址是什么？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "auch",
+    "id": "de1-w35",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "也"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "danke",
+    "id": "de1-w36",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "谢谢"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bitte",
+    "id": "de1-w37",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "请；不客气"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Vielen Dank",
+    "id": "de1-w38",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "非常感谢"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Vielen Dank, Frau Wolf.",
+        "cn": "非常感谢，沃尔夫女士。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Wie bitte?",
+    "id": "de1-w39",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "请再说一遍？"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Auf Wiederhören",
+    "id": "de1-w40",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "再见（电话用语）"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Vielen Dank, Herr Li. Auf Wiederhören!",
+        "cn": "非常感谢，李先生。再见！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Gute Nacht",
+    "id": "de1-w41",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "晚安"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "willkommen",
+    "id": "de1-w42",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "欢迎"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "interessant",
+    "id": "de1-w43",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "有趣的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bei",
+    "id": "de1-w44",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在……处"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Entschuldigung",
+    "id": "de1-w45",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "道歉；复数 die Entschuldigungen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Herr",
+    "id": "de1-w46",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "先生；复数 die Herren"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Guten Tag, hier ist Herr Li.",
+        "cn": "您好，我是李先生。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Dame",
+    "id": "de1-w47",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女士；复数 die Damen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Kind",
+    "id": "de1-w48",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "孩子；复数 die Kinder"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Frau",
+    "id": "de1-w49",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女士；女人；复数 die Frauen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Vielen Dank, Frau Wolf.",
+        "cn": "非常感谢，沃尔夫女士。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Papa",
+    "id": "de1-w50",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "爸爸；复数 die Papas"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Musik",
+    "id": "de1-w51",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "音乐"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "international",
+    "id": "de1-w52",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "国际的"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Buchstabe",
+    "id": "de1-w53",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "字母；复数 die Buchstaben"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Alphabet",
+    "id": "de1-w54",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "字母表；复数 die Alphabete"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Firma",
+    "id": "de1-w55",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "公司；复数 die Firmen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Familienname",
+    "id": "de1-w56",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "姓氏；复数 die Familiennamen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Straße",
+    "id": "de1-w57",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "街道；复数 die Straßen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Stadt",
+    "id": "de1-w58",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "城市；复数 die Städte"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Land",
+    "id": "de1-w59",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "国家；复数 die Länder"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die E-Mail",
+    "id": "de1-w60",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "电子邮件；复数 die E-Mails"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Telefon",
+    "id": "de1-w61",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "电话；复数 die Telefone"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Formular",
+    "id": "de1-w62",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "表格；复数 die Formulare"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Kurs",
+    "id": "de1-w63",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "课程；复数 die Kurse"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Fremdsprache",
+    "id": "de1-w64",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "外语；复数 die Fremdsprachen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Anmeldung",
+    "id": "de1-w65",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "登记；报名；复数 die Anmeldungen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Postleitzahl",
+    "id": "de1-w66",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "邮政编码；复数 die Postleitzahlen"
+      }
+    ],
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Adresse",
+    "id": "de1-w67",
+    "phonetic0": "",
+    "phonetic1": "",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "地址；复数 die Adressen"
+      }
+    ],
+    "sentences": [
+      {
+        "c": "Was ist Ihre Adresse?",
+        "cn": "您的地址是什么？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": 71001,
+    "enName": "a11-l1-word",
+    "name": "A1.1 · 1 初次见面 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l01.json",
+    "length": 67,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "初次见面"
+    ]
+  },
+  {
+    "id": 71002,
+    "enName": "a11-l2-word",
+    "name": "A1.1 · 2 我的家庭 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l02.json",
+    "length": 71,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "我的家庭"
+    ]
+  },
+  {
+    "id": 71003,
+    "enName": "a11-l3-word",
+    "name": "A1.1 · 3 购物 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l03.json",
+    "length": 65,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "购物"
+    ]
+  },
+  {
+    "id": 71004,
+    "enName": "a11-l4-word",
+    "name": "A1.1 · 4 我的住处 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l04.json",
+    "length": 86,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "我的住处"
+    ]
+  },
+  {
+    "id": 71005,
+    "enName": "a11-l5-word",
+    "name": "A1.1 · 5 我的一天 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l05.json",
+    "length": 72,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "我的一天"
+    ]
+  },
+  {
+    "id": 71006,
+    "enName": "a11-l6-word",
+    "name": "A1.1 · 6 休闲时光 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l06.json",
+    "length": 88,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "休闲时光"
+    ]
+  },
+  {
+    "id": 71007,
+    "enName": "a11-l7-word",
+    "name": "A1.1 · 7 孩子与学校 · 词汇",
+    "description": "配合 Schritte plus Neu 1 的原创德中练习",
+    "categoryId": 1,
+    "url": "a11-l07.json",
+    "length": 52,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.1",
+    "tags": [
+      "孩子与学校"
+    ]
+  },
+  {
+    "id": 73001,
+    "enName": "a12-l8-word",
+    "name": "A1.2 · 8 职业与工作 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l08.json",
+    "length": 54,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "职业与工作"
+    ]
+  },
+  {
+    "id": 73002,
+    "enName": "a12-l9-word",
+    "name": "A1.2 · 9 行政办事 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l09.json",
+    "length": 54,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "行政办事"
+    ]
+  },
+  {
+    "id": 73003,
+    "enName": "a12-l10-word",
+    "name": "A1.2 · 10 健康与疾病 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l10.json",
+    "length": 51,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "健康与疾病"
+    ]
+  },
+  {
+    "id": 73004,
+    "enName": "a12-l11-word",
+    "name": "A1.2 · 11 市内出行 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l11.json",
+    "length": 48,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "市内出行"
+    ]
+  },
+  {
+    "id": 73005,
+    "enName": "a12-l12-word",
+    "name": "A1.2 · 12 客户服务 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l12.json",
+    "length": 45,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "客户服务"
+    ]
+  },
+  {
+    "id": 73006,
+    "enName": "a12-l13-word",
+    "name": "A1.2 · 13 买新衣 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l13.json",
+    "length": 52,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "买新衣"
+    ]
+  },
+  {
+    "id": 73007,
+    "enName": "a12-l14-word",
+    "name": "A1.2 · 14 节日与庆祝 · 词汇",
+    "description": "配合 Schritte plus Neu 2 的原创德中练习",
+    "categoryId": 1,
+    "url": "a12-l14.json",
+    "length": 54,
+    "language": "de",
+    "translateLanguage": "zh_CN",
+    "version": 1,
+    "type": "word",
+    "isDefault": false,
+    "recommended": true,
+    "cover": null,
+    "hidden": false,
+    "category": "德语 A1.2",
+    "tags": [
+      "节日与庆祝"
+    ]
+  }
+]

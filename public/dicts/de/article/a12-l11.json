@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de11-a1",
+    "title": "Die erste Kreuzung",
+    "titleTranslate": "第一个路口",
+    "text": "Entschuldigung, wie komme ich zur Post?\nGehen Sie geradeaus bis zur Ampel.\nDort gehen Sie nach rechts.",
+    "textTranslate": "打扰一下，去邮局怎么走？\n一直往前走到红绿灯。\n在那里向右转。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de11-a2",
+    "title": "Bus oder Fahrrad?",
+    "titleTranslate": "公交还是自行车",
+    "text": "Wie kommst du zur Schule?\nBei Regen fahre ich mit dem Bus.\nSonst fahre ich mit dem Fahrrad.",
+    "textTranslate": "你怎么去学校？\n下雨时我坐公交。\n其他时候我骑自行车。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de11-a3",
+    "title": "Wo ist die Bank?",
+    "titleTranslate": "银行在哪里",
+    "text": "Die Bank ist neben der Post.\nIst das vor oder hinter der Brücke?\nHinter der Brücke auf der linken Seite.",
+    "textTranslate": "银行在邮局旁边。\n那是在桥前还是桥后？\n过桥后在左边。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de11-a4",
+    "title": "In der Innenstadt",
+    "titleTranslate": "在市中心",
+    "text": "Wohin gehst du jetzt?\nIch gehe zum Bahnhof. Und du?\nIch gehe in die Bücherei und leihe ein Buch aus.",
+    "textTranslate": "你现在要去哪里？\n我去火车站。你呢？\n我去图书馆借一本书。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de11-a5",
+    "title": "Am Bahnsteig",
+    "titleTranslate": "在站台上",
+    "text": "Von welchem Gleis fährt der Zug ab?\nHeute fährt er von Gleis drei.\nMuss ich in Bremen umsteigen?\nNein, der Zug fährt direkt.",
+    "textTranslate": "火车从哪条股道发车？\n今天从三号股道发车。\n我需要在不来梅换车吗？\n不用，这趟车直达。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

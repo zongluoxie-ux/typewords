@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de5-a1",
+    "title": "Vor der Arbeit",
+    "titleTranslate": "上班前",
+    "text": "Wann stehst du auf?\nIch stehe um sechs Uhr auf.\nDann frühstücke ich und gehe zur Arbeit.",
+    "textTranslate": "你几点起床？\n我六点起床。\n然后我吃早饭去上班。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de5-a2",
+    "title": "Die Uhrzeit",
+    "titleTranslate": "几点了",
+    "text": "Wie spät ist es jetzt?\nEs ist halb acht.\nDer Bus kommt um Viertel vor acht.\nDann haben wir noch Zeit.",
+    "textTranslate": "现在几点了？\n现在七点半。\n公共汽车七点四十五分来。\n那我们还有时间。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de5-a3",
+    "title": "Im Stundenplan",
+    "titleTranslate": "看课表",
+    "text": "Wann fängt der Kurs an?\nEr fängt am Dienstag um neun Uhr an.\nWann endet er?\nUm zwölf Uhr.",
+    "textTranslate": "课程什么时候开始？\n周二九点开始。\n几点结束？\n十二点。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de5-a4",
+    "title": "Nach dem Kurs",
+    "titleTranslate": "下课后",
+    "text": "Am Nachmittag kaufe ich ein.\nDann räume ich die Küche auf.\nAm Abend rufe ich meine Mutter an.",
+    "textTranslate": "我下午去购物。\n然后我收拾厨房。\n晚上我给我妈妈打电话。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de5-a5",
+    "title": "Vor der Bibliothek",
+    "titleTranslate": "在图书馆门口",
+    "text": "Ist die Bibliothek heute geöffnet?\nJa, von zehn bis achtzehn Uhr.\nAm Sonntag ist sie geschlossen.",
+    "textTranslate": "图书馆今天开门吗？\n开，从十点到十八点。\n星期天闭馆。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

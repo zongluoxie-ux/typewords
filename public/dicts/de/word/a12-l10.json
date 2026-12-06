@@ -1,0 +1,1037 @@
+[
+  {
+    "word": "die Gesundheit",
+    "id": "de10-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "健康"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Krankheit",
+    "id": "de10-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "疾病；复数 die Krankheiten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Notaufnahme",
+    "id": "de10-w3",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "急诊科；复数 die Notaufnahmen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Tablette",
+    "id": "de10-w4",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "药片；复数 die Tabletten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Auge",
+    "id": "de10-w5",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "眼睛；复数 die Augen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "wehtun",
+    "id": "de10-w6",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "疼"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Unfall",
+    "id": "de10-w7",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "事故；复数 die Unfälle"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schmerz",
+    "id": "de10-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "疼痛；复数 die Schmerzen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "sollen",
+    "id": "de10-w9",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "应该（转述嘱咐）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beide",
+    "id": "de10-w10",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "两个都"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schlimm",
+    "id": "de10-w11",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "严重的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Bein",
+    "id": "de10-w12",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "腿；复数 die Beine"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Haar",
+    "id": "de10-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "头发；复数 die Haare"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Ohr",
+    "id": "de10-w14",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "耳朵；复数 die Ohren"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Arm",
+    "id": "de10-w15",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "胳膊；复数 die Arme"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Bauch",
+    "id": "de10-w16",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "腹部；复数 die Bäuche"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Finger",
+    "id": "de10-w17",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "手指；复数 die Finger"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Fuß",
+    "id": "de10-w18",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "脚；复数 die Füße"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Mein rechter Fuß tut weh.",
+        "cn": "我的右脚疼。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Hals",
+    "id": "de10-w19",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "脖子；喉咙；复数 die Hälse"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Kopf",
+    "id": "de10-w20",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "头；复数 die Köpfe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Rücken",
+    "id": "de10-w21",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "背部；复数 die Rücken"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Brust",
+    "id": "de10-w22",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "胸部"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Hand",
+    "id": "de10-w23",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "手；复数 die Hände"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Nase",
+    "id": "de10-w24",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "鼻子；复数 die Nasen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Mund",
+    "id": "de10-w25",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "嘴；复数 die Münder"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Zahn",
+    "id": "de10-w26",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "牙齿；复数 die Zähne"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "informieren",
+    "id": "de10-w27",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "告知"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ausfallen",
+    "id": "de10-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "取消；停课"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Nachricht",
+    "id": "de10-w29",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "消息；复数 die Nachrichten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Danke für die Nachricht. Gute Besserung!",
+        "cn": "谢谢你告诉我们。祝早日康复！"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gesund",
+    "id": "de10-w30",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "健康的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hoffentlich",
+    "id": "de10-w31",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "但愿"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Fieber",
+    "id": "de10-w32",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "发烧"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Husten",
+    "id": "de10-w33",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "咳嗽"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schnupfen",
+    "id": "de10-w34",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "伤风；流鼻涕"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Krankmeldung",
+    "id": "de10-w35",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "病假通知；复数 die Krankmeldungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Absender",
+    "id": "de10-w36",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "寄件人；复数 die Absender"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Empfänger",
+    "id": "de10-w37",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "收件人；复数 die Empfänger"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Anrede",
+    "id": "de10-w38",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "称呼；复数 die Anreden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Datum",
+    "id": "de10-w39",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "日期；复数 die Daten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schicken",
+    "id": "de10-w40",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "寄送"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Sprechstunde",
+    "id": "de10-w41",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "门诊时间；复数 die Sprechstunden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Notfall",
+    "id": "de10-w42",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "紧急情况；复数 die Notfälle"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "in der Nähe",
+    "id": "de10-w43",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在附近"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "vorbeikommen",
+    "id": "de10-w44",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "过来一趟"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Versichertenkarte",
+    "id": "de10-w45",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "医保卡；复数 die Versichertenkarten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ja, ich bringe meine Versichertenkarte mit.",
+        "cn": "方便，我会带医保卡。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Boden",
+    "id": "de10-w46",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "地面；复数 die Böden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "liegen",
+    "id": "de10-w47",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "躺；位于"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Notarzt",
+    "id": "de10-w48",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "急救医生；复数 die Notärzte"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Hilfe",
+    "id": "de10-w49",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "帮助"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "plötzlich",
+    "id": "de10-w50",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "突然"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Verletzung",
+    "id": "de10-w51",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "伤；复数 die Verletzungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

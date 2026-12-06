@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de9-a1",
+    "title": "Am Schalter",
+    "titleTranslate": "在办事窗口",
+    "text": "Ich möchte meine Adresse ändern.\nFüllen Sie bitte diesen Antrag aus.\nMuss ich hier unterschreiben?\nJa, bitte unten rechts.",
+    "textTranslate": "我想更改住址。\n请填写这份申请。\n我必须在这里签字吗？\n是的，请在右下角签字。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de9-a2",
+    "title": "Ein Wort auf dem Formular",
+    "titleTranslate": "表格上的一个词",
+    "text": "Was bedeutet Geburtsort?\nDas ist der Ort, wo Sie geboren sind.\nKönnen Sie das bitte wiederholen?",
+    "textTranslate": "Geburtsort 是什么意思？\n就是您出生的地方。\n请您再说一遍好吗？",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de9-a3",
+    "title": "Im Wartebereich",
+    "titleTranslate": "在等候区",
+    "text": "Ziehen Sie bitte eine Nummer.\nWarten Sie hier, bitte.\nJetzt bin ich dran.",
+    "textTranslate": "请取一个号。\n请在这里等。\n现在轮到我了。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de9-a4",
+    "title": "Ist das erlaubt?",
+    "titleTranslate": "这样可以吗",
+    "text": "Darf man hier parken?\nNein, hier ist Parken verboten.\nDann fahre ich zum Parkplatz.",
+    "textTranslate": "这里可以停车吗？\n不可以，这里禁止停车。\n那我开去停车场。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de9-a5",
+    "title": "Vor dem Termin",
+    "titleTranslate": "预约之前",
+    "text": "Welche Dokumente muss ich mitbringen?\nBringen Sie bitte Ihren Pass mit.\nDanke. Ich habe noch eine Frage.",
+    "textTranslate": "我需要带哪些文件？\n请带上您的护照。\n谢谢。我还有一个问题。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

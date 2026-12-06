@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de13-a1",
+    "title": "Eine Jacke für den Winter",
+    "titleTranslate": "买一件冬季外套",
+    "text": "Ich suche eine warme Jacke.\nWelche Farbe möchten Sie?\nAm liebsten dunkelblau.",
+    "textTranslate": "我想买一件暖和的外套。\n您想要什么颜色？\n最好是深蓝色。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de13-a2",
+    "title": "Vor dem Spiegel",
+    "titleTranslate": "在镜子前",
+    "text": "Wie gefällt dir der Mantel?\nEr gefällt mir gut, aber er ist zu weit.\nDie Jacke passt dir besser.",
+    "textTranslate": "你觉得这件大衣怎么样？\n我挺喜欢，不过它太宽松了。\n那件夹克更合你的身。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de13-a3",
+    "title": "Im Kaufhaus",
+    "titleTranslate": "在百货商场",
+    "text": "Welche Bluse meinst du?\nDiese hier, die weiße.\nGibt es sie auch in Größe vierzig?",
+    "textTranslate": "你指哪件女式衬衫？\n这件，就是这件白色的。\n它也有四十码吗？",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de13-a4",
+    "title": "Anprobieren",
+    "titleTranslate": "试穿",
+    "text": "Kann ich diese Hose anprobieren?\nJa, die Kabine ist dort hinten.\nSie passt. Ich nehme sie.",
+    "textTranslate": "我可以试这条裤子吗？\n可以，试衣间在那后面。\n正合身。我要这条。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de13-a5",
+    "title": "Was gefällt dir am besten?",
+    "titleTranslate": "你最喜欢什么",
+    "text": "Ich mag den Hafen. Dort gehe ich gern spazieren.\nMir gefällt der Strand besser.\nAm liebsten bin ich im Sommer am Meer.",
+    "textTranslate": "我喜欢港口。我喜欢在那里散步。\n我更喜欢海滩。\n夏天我最喜欢待在海边。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

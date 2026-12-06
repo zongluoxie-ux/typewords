@@ -1,0 +1,1102 @@
+[
+  {
+    "word": "die Kleidung",
+    "id": "de13-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "服装"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Jacke",
+    "id": "de13-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "夹克；复数 die Jacken"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich suche eine warme Jacke.",
+        "cn": "我想买一件暖和的外套。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Mantel",
+    "id": "de13-w3",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "大衣；复数 die Mäntel"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Wie gefällt dir der Mantel?",
+        "cn": "你觉得这件大衣怎么样？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dünn",
+    "id": "de13-w4",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "薄的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "weit",
+    "id": "de13-w5",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "宽松的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Er gefällt mir gut, aber er ist zu weit.",
+        "cn": "我挺喜欢，不过它太宽松了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "eng",
+    "id": "de13-w6",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "紧的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "passen",
+    "id": "de13-w7",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "合身"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Bluse",
+    "id": "de13-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女式衬衫；复数 die Blusen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Welche Bluse meinst du?",
+        "cn": "你指哪件女式衬衫？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das T-Shirt",
+    "id": "de13-w9",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "T恤；复数 die T-Shirts"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schuh",
+    "id": "de13-w10",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "鞋；复数 die Schuhe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Hose",
+    "id": "de13-w11",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "裤子；复数 die Hosen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Kann ich diese Hose anprobieren?",
+        "cn": "我可以试这条裤子吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Rock",
+    "id": "de13-w12",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "裙子；复数 die Röcke"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Kleid",
+    "id": "de13-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "连衣裙；复数 die Kleider"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Stiefel",
+    "id": "de13-w14",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "靴子；复数 die Stiefel"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Pullover",
+    "id": "de13-w15",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "毛衣；复数 die Pullover"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Socke",
+    "id": "de13-w16",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "短袜；复数 die Socken"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Strumpf",
+    "id": "de13-w17",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "长袜；复数 die Strümpfe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Jeans",
+    "id": "de13-w18",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "牛仔裤；复数 die Jeans"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Tuch",
+    "id": "de13-w19",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "头巾；方巾；复数 die Tücher"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Hemd",
+    "id": "de13-w20",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "衬衫；复数 die Hemden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Anzug",
+    "id": "de13-w21",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "西装；复数 die Anzüge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Brille",
+    "id": "de13-w22",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "眼镜；复数 die Brillen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Regenschirm",
+    "id": "de13-w23",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "雨伞；复数 die Regenschirme"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "langweilig",
+    "id": "de13-w24",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "无聊的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "günstig",
+    "id": "de13-w25",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "实惠的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "perfekt",
+    "id": "de13-w26",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "完美的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "stehen",
+    "id": "de13-w27",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "适合；站立"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gefallen",
+    "id": "de13-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "使喜欢"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Landschaft",
+    "id": "de13-w29",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "风景；复数 die Landschaften"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Berg",
+    "id": "de13-w30",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "山；复数 die Berge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Dorf",
+    "id": "de13-w31",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "村庄；复数 die Dörfer"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Wald",
+    "id": "de13-w32",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "森林；复数 die Wälder"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Strand",
+    "id": "de13-w33",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "海滩；复数 die Strände"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Mir gefällt der Strand besser.",
+        "cn": "我更喜欢海滩。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Meer",
+    "id": "de13-w34",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "大海；复数 die Meere"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Am liebsten bin ich im Sommer am Meer.",
+        "cn": "夏天我最喜欢待在海边。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Hafen",
+    "id": "de13-w35",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "港口；复数 die Häfen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich mag den Hafen. Dort gehe ich gern spazieren.",
+        "cn": "我喜欢港口。我喜欢在那里散步。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "lieber",
+    "id": "de13-w36",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "更喜欢"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "am liebsten",
+    "id": "de13-w37",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "最喜欢"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Am liebsten dunkelblau.",
+        "cn": "最好是深蓝色。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "besser",
+    "id": "de13-w38",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "更好"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Die Jacke passt dir besser.",
+        "cn": "那件夹克更合你的身。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "am besten",
+    "id": "de13-w39",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "最好"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "mehr",
+    "id": "de13-w40",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "更多"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "am meisten",
+    "id": "de13-w41",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "最多"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zufrieden",
+    "id": "de13-w42",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "满意的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Koffer",
+    "id": "de13-w43",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "行李箱；复数 die Koffer"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gehören",
+    "id": "de13-w44",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "属于"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Erdgeschoss",
+    "id": "de13-w45",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "底层；复数 die Erdgeschosse"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Eingang",
+    "id": "de13-w46",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "入口；复数 die Eingänge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Größe",
+    "id": "de13-w47",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "尺码；复数 die Größen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Gibt es sie auch in Größe vierzig?",
+        "cn": "它也有四十码吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "anziehen",
+    "id": "de13-w48",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "穿上"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "anprobieren",
+    "id": "de13-w49",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "试穿"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Kann ich diese Hose anprobieren?",
+        "cn": "我可以试这条裤子吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Seife",
+    "id": "de13-w50",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "肥皂；复数 die Seifen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Zahnbürste",
+    "id": "de13-w51",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "牙刷；复数 die Zahnbürsten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Zahnpasta",
+    "id": "de13-w52",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "牙膏"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

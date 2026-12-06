@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de2-a1",
+    "title": "Wie geht es dir?",
+    "titleTranslate": "近况如何",
+    "text": "Hallo, wie geht es dir?\nGut, danke. Und dir?\nAuch gut. Wir haben jetzt Pause.",
+    "textTranslate": "你好，你最近怎么样？\n挺好的，谢谢。你呢？\n我也挺好。我们现在休息。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de2-a2",
+    "title": "Ein Familienfoto",
+    "titleTranslate": "家庭照片",
+    "text": "Wer ist die Frau auf dem Foto?\nDas ist meine Schwester.\nUnd sind das deine Eltern?\nJa, sie wohnen in Berlin.",
+    "textTranslate": "照片里的女士是谁？\n那是我的姐妹。\n那是你的父母吗？\n是的，他们住在柏林。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de2-a3",
+    "title": "Zwei Wohnorte",
+    "titleTranslate": "两个住处",
+    "text": "Wo lebt dein Bruder?\nEr lebt in Kiel. Ich wohne in Hamburg.\nWohnt ihr zusammen?\nNein, wir wohnen nicht zusammen.",
+    "textTranslate": "你兄弟住在哪里？\n他住在基尔。我住在汉堡。\n你们住在一起吗？\n不，我们没有住在一起。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de2-a4",
+    "title": "Ein Interview",
+    "titleTranslate": "一次采访",
+    "text": "Wie alt ist deine Tochter?\nSie ist zwölf Jahre alt.\nUnd wie alt ist dein Sohn?\nEr ist erst vier.",
+    "textTranslate": "你女儿几岁了？\n她十二岁了。\n你儿子几岁了？\n他才四岁。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de2-a5",
+    "title": "Eine neue Nachbarin",
+    "titleTranslate": "新来的女邻居",
+    "text": "Woher kommen Sie?\nIch komme aus der Schweiz.\nLeben Sie jetzt in Deutschland?\nJa, ich arbeite hier als Lehrerin.",
+    "textTranslate": "您来自哪里？\n我来自瑞士。\n您现在住在德国吗？\n是的，我在这里当老师。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

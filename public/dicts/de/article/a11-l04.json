@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de4-a1",
+    "title": "Bei der Besichtigung",
+    "titleTranslate": "看房",
+    "text": "Hier ist die Küche.\nUnd wo ist das Bad?\nDas Bad ist dort, neben der Küche.",
+    "textTranslate": "这里是厨房。\n那浴室在哪里？\n浴室在那里，厨房旁边。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de4-a2",
+    "title": "Passt das Zimmer?",
+    "titleTranslate": "房间合适吗",
+    "text": "Wie findest du das Zimmer?\nEs ist klein, aber sehr hell.\nDie Wohnung ist nicht teuer.",
+    "textTranslate": "你觉得这个房间怎么样？\n它虽小，却很明亮。\n这套房租金不贵。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de4-a3",
+    "title": "Ein neuer Tisch",
+    "titleTranslate": "一张新桌子",
+    "text": "Wie gefällt dir der Tisch?\nEr ist schön. Die Farbe gefällt mir.\nUnd die Lampe? Sie ist grün.",
+    "textTranslate": "你觉得这张桌子怎么样？\n它很好看。我喜欢这个颜色。\n那盏灯呢？它是绿色的。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de4-a4",
+    "title": "Eine Wohnungsanzeige",
+    "titleTranslate": "一则出租广告",
+    "text": "Wir suchen eine Wohnung mit Balkon.\nHier ist eine Anzeige: zwei Zimmer und ein Bad.\nWie hoch ist die Miete?\nSie kostet sechshundert Euro im Monat.",
+    "textTranslate": "我们想找一套带阳台的房子。\n这里有一则广告：两个房间，一间浴室。\n房租多少？\n每月六百欧元。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de4-a5",
+    "title": "Ein Anruf wegen eines Bettes",
+    "titleTranslate": "打电话问床",
+    "text": "Guten Tag, verkaufen Sie noch das Bett?\nJa. Es ist zwei Meter lang.\nKann ich es morgen sehen?\nJa, gern. Ich bin zu Hause.",
+    "textTranslate": "您好，您的床还在卖吗？\n是的。它长两米。\n我明天能来看看吗？\n当然可以。我在家。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

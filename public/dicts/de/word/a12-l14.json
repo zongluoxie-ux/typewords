@@ -1,0 +1,1112 @@
+[
+  {
+    "word": "das Fest",
+    "id": "de14-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "节日；庆典；复数 die Feste"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Geburtstag",
+    "id": "de14-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "生日；复数 die Geburtstage"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Wann hast du Geburtstag?",
+        "cn": "你什么时候过生日？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "feiern",
+    "id": "de14-w3",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "庆祝"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Abschied",
+    "id": "de14-w4",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "告别；复数 die Abschiede"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bald",
+    "id": "de14-w5",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "不久"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "wünschen",
+    "id": "de14-w6",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "祝愿"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gratulieren",
+    "id": "de14-w7",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "祝贺"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Glückwunsch",
+    "id": "de14-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "祝贺；复数 die Glückwünsche"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "glauben",
+    "id": "de14-w9",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "相信"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "besuchen",
+    "id": "de14-w10",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "探访"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beginnen",
+    "id": "de14-w11",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "开始"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Arbeitsstelle",
+    "id": "de14-w12",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "工作岗位；复数 die Arbeitsstellen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Glück",
+    "id": "de14-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "好运；幸福"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Freude",
+    "id": "de14-w14",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "喜悦"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Januar",
+    "id": "de14-w15",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "一月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Februar",
+    "id": "de14-w16",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "二月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der März",
+    "id": "de14-w17",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "三月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der April",
+    "id": "de14-w18",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "四月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Mai",
+    "id": "de14-w19",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "五月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Juni",
+    "id": "de14-w20",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "六月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Juli",
+    "id": "de14-w21",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "七月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der August",
+    "id": "de14-w22",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "八月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der September",
+    "id": "de14-w23",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "九月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Oktober",
+    "id": "de14-w24",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "十月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der November",
+    "id": "de14-w25",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "十一月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Am neunzehnten November.",
+        "cn": "十一月十九日。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Dezember",
+    "id": "de14-w26",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "十二月"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Geschenk",
+    "id": "de14-w27",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "礼物；复数 die Geschenke"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schenken",
+    "id": "de14-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "赠送"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Was schenken wir Emma?",
+        "cn": "我们送埃玛什么？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "wunderbar",
+    "id": "de14-w29",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "非常棒的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Nachtisch",
+    "id": "de14-w30",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "甜点"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "putzen",
+    "id": "de14-w31",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "打扫"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Laptop",
+    "id": "de14-w32",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "笔记本电脑；复数 die Laptops"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "schmutzig",
+    "id": "de14-w33",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "脏的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "waschen",
+    "id": "de14-w34",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "洗"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Feier",
+    "id": "de14-w35",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "庆祝活动；复数 die Feiern"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Die Feier beginnt um sieben Uhr bei mir.",
+        "cn": "聚会七点在我家开始。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "organisieren",
+    "id": "de14-w36",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "组织"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Bescheid geben",
+    "id": "de14-w37",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "告知；回话"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Einladung",
+    "id": "de14-w38",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "邀请；复数 die Einladungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Danke für die Einladung. Ich komme gern.",
+        "cn": "谢谢邀请。我很乐意来。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "einladen",
+    "id": "de14-w39",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "邀请"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Flug",
+    "id": "de14-w40",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "航班；复数 die Flüge"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "herzlich",
+    "id": "de14-w41",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "衷心地"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Gast",
+    "id": "de14-w42",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "客人；复数 die Gäste"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Grund",
+    "id": "de14-w43",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "原因；复数 die Gründe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Antwort",
+    "id": "de14-w44",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "答复；复数 die Antworten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bitten",
+    "id": "de14-w45",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "请求"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Weihnachten",
+    "id": "de14-w46",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "圣诞节"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Ostern",
+    "id": "de14-w47",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "复活节"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Silvester",
+    "id": "de14-w48",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "除夕（12月31日）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "Neujahr",
+    "id": "de14-w49",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "元旦"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "gewinnen",
+    "id": "de14-w50",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "赢得"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Karte",
+    "id": "de14-w51",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "贺卡；卡片；复数 die Karten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Was schreibst du auf die Karte?",
+        "cn": "你在贺卡上写什么？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Hochzeit",
+    "id": "de14-w52",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "婚礼；复数 die Hochzeiten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "absagen",
+    "id": "de14-w53",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "取消；婉拒"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zusagen",
+    "id": "de14-w54",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "答应赴约"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

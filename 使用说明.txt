@@ -1,0 +1,8 @@
+Schritte plus Neu · TypeWords 德语版
+
+Mac 启动：双击「启动 TypeWords.command」。首次启动需要联网下载 Nuxt 和依赖，请保留终端窗口。浏览器将打开原版首页；如未自动打开，请使用终端显示的本地地址。关闭终端或按 Ctrl+C 可停止。
+
+首页「开始学习」进入原版单词书架；在词典列表选择 A1.1 或 A1.2 的一课，加入学习后进入原版打字练习。「文章」可选本册的课文和逐句练习。「学习资料」提供两册原书和补充语法。学习记录保存在浏览器内，继续时请使用同一浏览器和地址。
+
+自编课程在 course/lessons.json，可用 python3 course/rebuild.py 更新。原书页位于 public/schritte/private。
+基于 zyronon/TypeWords 的 1bcc2a2c0a169b37bea26b73f5a46a91d803558f，许可见 LICENSE。

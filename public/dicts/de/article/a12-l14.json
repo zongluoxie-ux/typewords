@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de14-a1",
+    "title": "Wann hast du Geburtstag?",
+    "titleTranslate": "你几号过生日",
+    "text": "Wann hast du Geburtstag?\nAm neunzehnten November.\nFeierst du am Wochenende?",
+    "textTranslate": "你什么时候过生日？\n十一月十九日。\n你周末庆祝吗？",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de14-a2",
+    "title": "Ein Geschenk aussuchen",
+    "titleTranslate": "选礼物",
+    "text": "Was schenken wir Emma?\nSie liest gern. Wir kaufen ihr ein Buch.\nGut, ich besorge es morgen.",
+    "textTranslate": "我们送埃玛什么？\n她喜欢读书。我们给她买本书。\n好，我明天去买。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de14-a3",
+    "title": "Eine Einladung",
+    "titleTranslate": "一份邀请",
+    "text": "Ich feiere am Samstag meinen Geburtstag.\nDie Feier beginnt um sieben Uhr bei mir.\nHast du Zeit? Gib mir bitte Bescheid.",
+    "textTranslate": "我周六庆祝生日。\n聚会七点在我家开始。\n你有空吗？请回我一声。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de14-a4",
+    "title": "Zusagen und absagen",
+    "titleTranslate": "接受和婉拒",
+    "text": "Danke für die Einladung. Ich komme gern.\nMein Bruder kann leider nicht kommen.\nSchade, aber ich freue mich auf dich.",
+    "textTranslate": "谢谢邀请。我很乐意来。\n很遗憾，我兄弟来不了。\n有点可惜，不过我很期待见到你。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de14-a5",
+    "title": "Ein Gruß zum Fest",
+    "titleTranslate": "送去节日祝福",
+    "text": "Was schreibst du auf die Karte?\nIch wünsche euch ein frohes neues Jahr!\nDas ist schön. Ich unterschreibe auch.",
+    "textTranslate": "你在贺卡上写什么？\n祝你们新年快乐！\n写得好。我也签个名。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

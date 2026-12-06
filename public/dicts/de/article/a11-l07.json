@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de7-a1",
+    "title": "Im Musikraum",
+    "titleTranslate": "在音乐教室",
+    "text": "Kannst du Klavier spielen?\nEin bisschen. Ich kann gut singen.\nDann singen wir zusammen.",
+    "textTranslate": "你会弹钢琴吗？\n会一点儿。我很会唱歌。\n那我们一起唱吧。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de7-a2",
+    "title": "Pläne für heute",
+    "titleTranslate": "今天的计划",
+    "text": "Was willst du heute üben?\nIch will einen Brief schreiben.\nDanach will ich mein Buch lesen.",
+    "textTranslate": "你今天想练什么？\n我想写一封信。\n之后我想看书。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de7-a3",
+    "title": "Was hast du gemacht?",
+    "titleTranslate": "你做了什么",
+    "text": "Hast du gestern Deutsch gelernt?\nJa, ich habe einen Text gelesen.\nDann habe ich drei Sätze geschrieben.",
+    "textTranslate": "你昨天学德语了吗？\n是的，我读了一篇文章。\n然后我写了三个句子。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de7-a4",
+    "title": "Nach dem Ausflug",
+    "titleTranslate": "郊游之后",
+    "text": "Wann seid ihr losgefahren?\nWir sind um acht Uhr losgefahren.\nAm Nachmittag sind wir zurückgekommen.",
+    "textTranslate": "你们什么时候出发的？\n我们八点出发的。\n下午我们回来了。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de7-a5",
+    "title": "Eine Nachricht für die Schule",
+    "titleTranslate": "给学校的留言",
+    "text": "Guten Morgen, hier ist Frau Li.\nMein Sohn ist heute krank.\nEr kann nicht zum Unterricht kommen.\nDanke für Ihren Anruf. Gute Besserung!",
+    "textTranslate": "早上好，我是李女士。\n我儿子今天生病了。\n他没法来上课。\n谢谢您来电。祝早日康复！",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

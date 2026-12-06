@@ -1,0 +1,1137 @@
+[
+  {
+    "word": "die Ausbildung",
+    "id": "de8-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "职业培训；复数 die Ausbildungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich mache eine Ausbildung als Elektriker.",
+        "cn": "我在接受电工职业培训。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Beruf",
+    "id": "de8-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "职业；复数 die Berufe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Arbeit",
+    "id": "de8-w3",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "工作"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beruflich",
+    "id": "de8-w4",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "职业方面的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Was machen Sie beruflich?",
+        "cn": "您是做什么工作的？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "als",
+    "id": "de8-w5",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "作为"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich mache eine Ausbildung als Elektriker.",
+        "cn": "我在接受电工职业培训。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bei",
+    "id": "de8-w6",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在（某单位）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ja, bei einem kleinen Betrieb.",
+        "cn": "是的，在一家小企业。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Betrieb",
+    "id": "de8-w7",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "企业；复数 die Betriebe"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ja, bei einem kleinen Betrieb.",
+        "cn": "是的，在一家小企业。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Firma",
+    "id": "de8-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "公司；复数 die Firmen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Elektriker",
+    "id": "de8-w9",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男电工；复数 die Elektriker"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich mache eine Ausbildung als Elektriker.",
+        "cn": "我在接受电工职业培训。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Elektrikerin",
+    "id": "de8-w10",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女电工；复数 die Elektrikerinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Auszubildende",
+    "id": "de8-w11",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男学徒；复数 die Auszubildenden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Auszubildende",
+    "id": "de8-w12",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女学徒；复数 die Auszubildenden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Krankenhaus",
+    "id": "de8-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "医院；复数 die Krankenhäuser"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Patient",
+    "id": "de8-w14",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男病人；复数 die Patienten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Patientin",
+    "id": "de8-w15",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女病人；复数 die Patientinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Hausmeister",
+    "id": "de8-w16",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "楼宇管理员；复数 die Hausmeister"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Hausmeisterin",
+    "id": "de8-w17",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女楼宇管理员；复数 die Hausmeisterinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Journalist",
+    "id": "de8-w18",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男记者；复数 die Journalisten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Journalistin",
+    "id": "de8-w19",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女记者；复数 die Journalistinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Interview",
+    "id": "de8-w20",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "采访；复数 die Interviews"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Chef",
+    "id": "de8-w21",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男上司；复数 die Chefs"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Chefin",
+    "id": "de8-w22",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女上司；复数 die Chefinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Thema",
+    "id": "de8-w23",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "主题；复数 die Themen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Schüler",
+    "id": "de8-w24",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男学生；复数 die Schüler"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Schülerin",
+    "id": "de8-w25",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女学生；复数 die Schülerinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Student",
+    "id": "de8-w26",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男大学生；复数 die Studenten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Studentin",
+    "id": "de8-w27",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女大学生；复数 die Studentinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "studieren",
+    "id": "de8-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "上大学"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Job",
+    "id": "de8-w29",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "工作；复数 die Jobs"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Stelle",
+    "id": "de8-w30",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "岗位；复数 die Stellen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Nein, das war meine erste Stelle.",
+        "cn": "没有，那是我的第一个岗位。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "selbstständig",
+    "id": "de8-w31",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "自雇的；独立的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "berufstätig",
+    "id": "de8-w32",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在职的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "arbeitslos",
+    "id": "de8-w33",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "失业的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zurzeit",
+    "id": "de8-w34",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "目前"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dauern",
+    "id": "de8-w35",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "持续"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "seit",
+    "id": "de8-w36",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "自从（持续至今）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Seit wann arbeitest du hier?",
+        "cn": "你从什么时候起在这里工作？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "vor",
+    "id": "de8-w37",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "在……之前"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Bewerbung",
+    "id": "de8-w38",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "求职申请；复数 die Bewerbungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Berufserfahrung",
+    "id": "de8-w39",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "工作经验"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Hattest du schon Berufserfahrung?",
+        "cn": "那时你已经有工作经验了吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Restaurant",
+    "id": "de8-w40",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "餐厅；复数 die Restaurants"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Kellner",
+    "id": "de8-w41",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男服务员；复数 die Kellner"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Köchin",
+    "id": "de8-w42",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "女厨师；复数 die Köchinnen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Koch",
+    "id": "de8-w43",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "男厨师；复数 die Köche"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Arbeitsplatz",
+    "id": "de8-w44",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "工作岗位；复数 die Arbeitsplätze"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Universität",
+    "id": "de8-w45",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "大学；复数 die Universitäten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "befristet",
+    "id": "de8-w46",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "有期限的"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Vollzeit",
+    "id": "de8-w47",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "全职"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Teilzeit",
+    "id": "de8-w48",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "兼职"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Ich suche eine Stelle in Teilzeit.",
+        "cn": "我想找一份兼职工作。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "halbtags",
+    "id": "de8-w49",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "半天"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Aushilfe",
+    "id": "de8-w50",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "临时帮工；复数 die Aushilfen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Sie suchen eine Aushilfe. Ist die Stelle noch frei?",
+        "cn": "你们在招帮工。这个岗位还有空缺吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "dringend",
+    "id": "de8-w51",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "急需地"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "pro Stunde",
+    "id": "de8-w52",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "每小时"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "tagsüber",
+    "id": "de8-w53",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "白天"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Stellenanzeige",
+    "id": "de8-w54",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "招聘广告；复数 die Stellenanzeigen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de12-a1",
+    "title": "Nach dem Kurs",
+    "titleTranslate": "下课之后",
+    "text": "Wann kannst du den Drucker bringen?\nGleich nach dem Kurs.\nGut, ich bin bis fünf Uhr da.",
+    "textTranslate": "你什么时候能把打印机送来？\n下课后马上就来。\n好，我五点之前都在。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de12-a2",
+    "title": "Die Heizung ist kaputt",
+    "titleTranslate": "暖气坏了",
+    "text": "Unsere Heizung funktioniert nicht.\nDer Techniker kommt in zwei Stunden.\nMuss ich zu Hause sein?",
+    "textTranslate": "我们的暖气不能正常工作。\n技术员两小时后来。\n我需要在家吗？",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de12-a3",
+    "title": "Eine höfliche Bitte",
+    "titleTranslate": "礼貌请求",
+    "text": "Könnten Sie bitte die Tür aufmachen?\nJa, einen Moment bitte.\nVielen Dank für Ihre Hilfe.",
+    "textTranslate": "您能把门打开吗？\n可以，请稍等一下。\n非常感谢您的帮助。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de12-a4",
+    "title": "Auf dem Anrufbeantworter",
+    "titleTranslate": "在电话答录机上留言",
+    "text": "Guten Tag, hier ist Frau Wolf.\nMein Drucker ist kaputt. Bitte rufen Sie mich zurück.\nSie erreichen mich heute ab drei Uhr.",
+    "textTranslate": "您好，我是沃尔夫女士。\n我的打印机坏了。请给我回电话。\n今天三点起您可以联系到我。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de12-a5",
+    "title": "An der Maschine",
+    "titleTranslate": "在机器旁边",
+    "text": "Welche Taste muss ich drücken?\nDrücken Sie die grüne Taste.\nJetzt funktioniert das Gerät wieder.",
+    "textTranslate": "我得按哪个按钮？\n请按绿色按钮。\n现在机器又能用了。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

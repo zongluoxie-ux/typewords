@@ -1,0 +1,947 @@
+[
+  {
+    "word": "der Kundenservice",
+    "id": "de12-w1",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "客户服务"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Tasche",
+    "id": "de12-w2",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "包；复数 die Taschen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Gerät",
+    "id": "de12-w3",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "设备；复数 die Geräte"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Jetzt funktioniert das Gerät wieder.",
+        "cn": "现在机器又能用了。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "kaputt",
+    "id": "de12-w4",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "坏了"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Mein Drucker ist kaputt. Bitte rufen Sie mich zurück.",
+        "cn": "我的打印机坏了。请给我回电话。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "reparieren",
+    "id": "de12-w5",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "修理"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Reparatur",
+    "id": "de12-w6",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "维修；复数 die Reparaturen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Techniker",
+    "id": "de12-w7",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "技术员；复数 die Techniker"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Der Techniker kommt in zwei Stunden.",
+        "cn": "技术员两小时后来。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Heizung",
+    "id": "de12-w8",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "暖气设备；复数 die Heizungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Unsere Heizung funktioniert nicht.",
+        "cn": "我们的暖气不能正常工作。"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Drucker",
+    "id": "de12-w9",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "打印机；复数 die Drucker"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Wann kannst du den Drucker bringen?",
+        "cn": "你什么时候能把打印机送来？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Modell",
+    "id": "de12-w10",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "型号；复数 die Modelle"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Garantie",
+    "id": "de12-w11",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "保修；复数 die Garantien"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "vorbeibringen",
+    "id": "de12-w12",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "送过来"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Mittagspause",
+    "id": "de12-w13",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "午休；复数 die Mittagspausen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nähen",
+    "id": "de12-w14",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "缝纫"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "duschen",
+    "id": "de12-w15",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "淋浴"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "vor dem Kurs",
+    "id": "de12-w16",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "上课前"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "nach der Arbeit",
+    "id": "de12-w17",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "下班后"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "beim Training",
+    "id": "de12-w18",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "训练时"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "in einer Woche",
+    "id": "de12-w19",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "一周后"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ab morgen",
+    "id": "de12-w20",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "从明天起"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bis Freitag",
+    "id": "de12-w21",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "到星期五为止"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "anmachen",
+    "id": "de12-w22",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "打开（设备）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ausmachen",
+    "id": "de12-w23",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "关闭（设备）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "aufmachen",
+    "id": "de12-w24",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "打开（门等）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Könnten Sie bitte die Tür aufmachen?",
+        "cn": "您能把门打开吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zumachen",
+    "id": "de12-w25",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "关上（门等）"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Tür",
+    "id": "de12-w26",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "门；复数 die Türen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Könnten Sie bitte die Tür aufmachen?",
+        "cn": "您能把门打开吗？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Ansage",
+    "id": "de12-w27",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "语音通知；复数 die Ansagen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "drücken",
+    "id": "de12-w28",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "按下"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Welche Taste muss ich drücken?",
+        "cn": "我得按哪个按钮？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Taste",
+    "id": "de12-w29",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "按钮；复数 die Tasten"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [
+      {
+        "c": "Welche Taste muss ich drücken?",
+        "cn": "我得按哪个按钮？"
+      }
+    ],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "verbinden",
+    "id": "de12-w30",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "接通；连接"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "hinterlassen",
+    "id": "de12-w31",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "留下"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "zurückrufen",
+    "id": "de12-w32",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "回电话"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Anschluss",
+    "id": "de12-w33",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "接口；电话线路；复数 die Anschlüsse"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Urlaub",
+    "id": "de12-w34",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "假期；复数 die Urlaube"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Kaffeemaschine",
+    "id": "de12-w35",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "咖啡机；复数 die Kaffeemaschinen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "bestellen",
+    "id": "de12-w36",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "订购"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "das Angebot",
+    "id": "de12-w37",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "报价；优惠；复数 die Angebote"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "anbieten",
+    "id": "de12-w38",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "提供"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Gebrauchsanweisung",
+    "id": "de12-w39",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "使用说明；复数 die Gebrauchsanweisungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Reinigung",
+    "id": "de12-w40",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "清洁；洗衣店；复数 die Reinigungen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Stecker",
+    "id": "de12-w41",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "插头；复数 die Stecker"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Steckdose",
+    "id": "de12-w42",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "插座；复数 die Steckdosen"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "ziehen",
+    "id": "de12-w43",
+    "trans": [
+      {
+        "pos": "",
+        "cn": "拉；拔"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "die Sekunde",
+    "id": "de12-w44",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "秒；复数 die Sekunden"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  },
+  {
+    "word": "der Deckel",
+    "id": "de12-w45",
+    "trans": [
+      {
+        "pos": "名词",
+        "cn": "盖子；复数 die Deckel"
+      }
+    ],
+    "phonetic0": "",
+    "phonetic1": "",
+    "sentences": [],
+    "phrases": [],
+    "synos": [],
+    "relWords": {
+      "root": "",
+      "rels": []
+    },
+    "etymology": []
+  }
+]

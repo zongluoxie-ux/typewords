@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de10-a1",
+    "title": "Wie geht es dir?",
+    "titleTranslate": "你感觉怎么样",
+    "text": "Was tut dir weh?\nMein rechter Fuß tut weh.\nSeit wann hast du Schmerzen?\nSeit gestern Abend.",
+    "textTranslate": "你哪里痛？\n我的右脚疼。\n你从什么时候开始疼的？\n从昨天晚上开始。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de10-a2",
+    "title": "Ein Anruf im Betrieb",
+    "titleTranslate": "给单位打电话",
+    "text": "Guten Morgen, hier ist Lin.\nIch bin heute krank und kann nicht arbeiten.\nDanke für die Nachricht. Gute Besserung!",
+    "textTranslate": "早上好，我是林。\n我今天生病了，不能工作。\n谢谢你告诉我们。祝早日康复！",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de10-a3",
+    "title": "In der Praxis",
+    "titleTranslate": "在诊所",
+    "text": "Was hat die Ärztin gesagt?\nIch soll heute zu Hause bleiben.\nDann sage ich meinen Termin ab.",
+    "textTranslate": "女医生怎么说？\n她嘱咐我今天待在家里。\n那我取消我的预约。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de10-a4",
+    "title": "Einen Termin vereinbaren",
+    "titleTranslate": "预约就诊",
+    "text": "Guten Tag, ich brauche einen Termin.\nPasst Ihnen morgen um zehn Uhr?\nJa, ich bringe meine Versichertenkarte mit.",
+    "textTranslate": "您好，我需要预约。\n明天十点您方便吗？\n方便，我会带医保卡。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de10-a5",
+    "title": "Eine Situation beschreiben",
+    "titleTranslate": "描述现场",
+    "text": "Was ist passiert?\nEin Mann ist vom Fahrrad gefallen.\nWo genau sind Sie?\nWir sind vor dem Bahnhof.",
+    "textTranslate": "发生了什么？\n一名男子从自行车上摔了下来。\n您具体在哪里？\n我们在火车站门前。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

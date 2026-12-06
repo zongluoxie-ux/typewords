@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de3-a1",
+    "title": "Was fehlt?",
+    "titleTranslate": "还缺什么",
+    "text": "Haben wir noch Milch?\nJa, aber wir haben keine Eier.\nDann schreibe ich Eier auf die Liste.",
+    "textTranslate": "我们还有牛奶吗？\n有，不过我们没有鸡蛋。\n那我把鸡蛋写到清单上。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de3-a2",
+    "title": "Am Obststand",
+    "titleTranslate": "在水果摊",
+    "text": "Was ist das auf Deutsch?\nDas ist eine Birne.\nAch so, das ist kein Apfel!",
+    "textTranslate": "这用德语怎么说？\n这是一个梨。\n原来如此，这不是苹果！",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de3-a3",
+    "title": "Für den Salat",
+    "titleTranslate": "准备沙拉",
+    "text": "Wie viele Tomaten brauchen wir?\nVier Tomaten und eine Zwiebel.\nIch kaufe auch zwei Gurken.",
+    "textTranslate": "我们需要几个番茄？\n四个番茄和一个洋葱。\n我还买两根黄瓜。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de3-a4",
+    "title": "An der Kasse",
+    "titleTranslate": "在收银台",
+    "text": "Was kostet ein Kilo Äpfel?\nEin Kilo kostet zwei Euro.\nDann nehme ich zwei Kilo.\nDas macht vier Euro.",
+    "textTranslate": "一公斤苹果多少钱？\n一公斤两欧元。\n那我要两公斤。\n一共四欧元。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de3-a5",
+    "title": "Ein einfaches Frühstück",
+    "titleTranslate": "一顿简单的早餐",
+    "text": "Ich möchte zwei Brötchen, bitte.\nMöchten Sie auch Butter?\nJa, gern. Zu Hause haben wir noch Käse.",
+    "textTranslate": "麻烦给我两个小面包。\n您也要黄油吗？\n好的。家里还有奶酪。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]

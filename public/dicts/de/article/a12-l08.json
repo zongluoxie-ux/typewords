@@ -1,0 +1,57 @@
+[
+  {
+    "id": "de8-a1",
+    "title": "In der Werkstatt",
+    "titleTranslate": "在车间里",
+    "text": "Was machen Sie beruflich?\nIch mache eine Ausbildung als Elektriker.\nArbeiten Sie in Hamburg?\nJa, bei einem kleinen Betrieb.",
+    "textTranslate": "您是做什么工作的？\n我在接受电工职业培训。\n您在汉堡工作吗？\n是的，在一家小企业。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de8-a2",
+    "title": "Seit September",
+    "titleTranslate": "从九月开始",
+    "text": "Seit wann arbeitest du hier?\nSeit September. Und du?\nIch bin seit zwei Jahren hier.",
+    "textTranslate": "你从什么时候起在这里工作？\n从九月开始。你呢？\n我来这里已经两年了。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de8-a3",
+    "title": "Der erste Job",
+    "titleTranslate": "第一份工作",
+    "text": "Früher war ich Kellnerin.\nHattest du schon Berufserfahrung?\nNein, das war meine erste Stelle.",
+    "textTranslate": "以前我是服务员。\n那时你已经有工作经验了吗？\n没有，那是我的第一个岗位。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de8-a4",
+    "title": "Eine Anzeige am Fenster",
+    "titleTranslate": "橱窗上的招聘广告",
+    "text": "Sie suchen eine Aushilfe. Ist die Stelle noch frei?\nJa. Können Sie samstags arbeiten?\nJa, am Vormittag habe ich Zeit.",
+    "textTranslate": "你们在招帮工。这个岗位还有空缺吗？\n有。您能在周六上班吗？\n能，我上午有时间。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  },
+  {
+    "id": "de8-a5",
+    "title": "Eine kurze Bewerbung",
+    "titleTranslate": "一份简短申请",
+    "text": "Ich suche eine Stelle in Teilzeit.\nIch habe schon in einer Bäckerei gearbeitet.\nGern komme ich zu einem Gespräch.",
+    "textTranslate": "我想找一份兼职工作。\n我以前在一家面包店工作过。\n我很愿意来面谈。",
+    "audioSrc": "",
+    "lrcPosition": [],
+    "questions": [],
+    "nameList": []
+  }
+]
