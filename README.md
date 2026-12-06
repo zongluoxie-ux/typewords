@@ -4,6 +4,22 @@
 
 [打开德语练习网站](https://zongluoxie-ux.github.io/typewords/)
 
+## 在代码中读取 PDF
+
+课程导入脚本可以调用 [PDF 转换模块](course/pdf_markdown.py)。它使用 [PyMuPDF4LLM](https://github.com/pymupdf/pymupdf4llm) 提取 Markdown，接受文件路径或 PDF 原始字节。使用 Python 3.10 或更高版本，在虚拟环境中运行 `python -m pip install -r course/requirements-pdf.txt` 安装依赖。
+
+```python
+from pathlib import Path
+from course.pdf_markdown import convert_pdf
+
+result = convert_pdf("教材.pdf")
+Path("教材.md").write_text(result["markdown"], encoding="utf-8")
+for page in result["pages"]:
+    print(page["page"], page["source"], page["markdown"][:80])
+```
+
+`pages` 保留每一页，页码从 1 开始，整份结果可直接序列化为 JSON。对于扫描教材，安装 Tesseract 和相应语言包后，传入 `ocr_language="deu+chi_sim"` 即可对未提取到文字的页面识别德文和简体中文。页面的 `source` 分别用 `text`、`ocr`、`empty` 标记提取文本、识别文本和空结果。
+
 ## 修改一课
 
 1. 编辑 [course/lessons.json](course/lessons.json)，找到对应课的词汇 `words`、逐句对照的对话 `articles` 或语法填空 `grammar`。
